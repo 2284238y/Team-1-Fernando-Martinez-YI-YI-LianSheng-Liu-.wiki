@@ -7,4 +7,4 @@ In order to realize the diversified control of automatic curtains, in this proje
 （3）User interface
 
 # Contents
--[System design overview](https://github.com/2284238y/Team-1-Fernando-Martinez-YI-YI-LianSheng-Liu-/wiki/System-design-overview)
+- [System design overview](https://github.com/2284238y/Team-1-Fernando-Martinez-YI-YI-LianSheng-Liu-/wiki/System-design-overview)
