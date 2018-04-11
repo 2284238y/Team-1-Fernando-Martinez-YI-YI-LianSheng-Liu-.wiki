@@ -1,0 +1,1 @@
+Automatically controlled curtains that can rise and fall
