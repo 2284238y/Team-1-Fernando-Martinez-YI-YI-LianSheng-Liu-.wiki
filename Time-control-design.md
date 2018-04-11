@@ -10,6 +10,5 @@ The specific control loop procedure is as follows:
 
 (1). Firstly, on the screen shows "Time started..."
      
-     '''
      print("Time started...")
-     '''
+     
