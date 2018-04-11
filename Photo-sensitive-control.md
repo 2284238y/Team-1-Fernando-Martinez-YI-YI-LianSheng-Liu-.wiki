@@ -40,3 +40,7 @@ The photo sensitive control system block diagram is below:
                 count = 0
     
 The whole code of this module can be found in the code.
+
+There are two youtube links about my photo sensitive control test:
+       https://youtu.be/SZ_Wty5v22Y
+       https://youtu.be/Fl68NOJqWSA
