@@ -8,3 +8,13 @@ In order to realize the diversified control of automatic curtains, in this proje
 
 # Contents
 - [System design overview](https://github.com/2284238y/Team-1-Fernando-Martinez-YI-YI-LianSheng-Liu-/wiki/System-design-overview)
+
+- [Hardware design overview](https://github.com/2284238y/Team-1-Fernando-Martinez-YI-YI-LianSheng-Liu-/wiki/Hardware-design-overview)
+
+- [Software design overview](https://github.com/2284238y/Team-1-Fernando-Martinez-YI-YI-LianSheng-Liu-/wiki/Software-design-overview)
+
+- [Time control design](https://github.com/2284238y/Team-1-Fernando-Martinez-YI-YI-LianSheng-Liu-/wiki/Time-control-design)
+
+- [Photo sensitive control](https://github.com/2284238y/Team-1-Fernando-Martinez-YI-YI-LianSheng-Liu-/wiki/Photo-sensitive-control)
+
+- [User interface](https://github.com/2284238y/Team-1-Fernando-Martinez-YI-YI-LianSheng-Liu-/wiki/User-interface)
