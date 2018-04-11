@@ -7,9 +7,9 @@ The photo sensitive control system block diagram is below:
 
 (1). Firstly, start the photosensitive control module and display "Photo Transistor started...", and initialize the count with count, defined as 0:
 
-print("Photo Transistor started...")
-    stable = 0
-    count=0
+    print("Photo Transistor started...")
+      stable = 0
+      count=0
 
 (2). Secondly, judge the input signal received by GPIO, GPIO should input low-level signal. The program code is as follows：
 
@@ -18,3 +18,24 @@ print("Photo Transistor started...")
             stable+=1
         else:
             stable-=1
+
+(3). Next, if stable > 10, curtains rise; if the stable < -10, curtain down; Observe the value of count at the same time, if count>30, stop working.
+
+
+        if(stable>10 and not up):
+            go_up()
+            up = True
+            down = False
+            stable=0
+            count=0
+        elif(stable<-10 and not down):
+            go_down()
+            down = True
+            up = False
+            stable=0
+            count
+        else:
+            if(count>30):
+                stable = 0
+                count = 0
+    
