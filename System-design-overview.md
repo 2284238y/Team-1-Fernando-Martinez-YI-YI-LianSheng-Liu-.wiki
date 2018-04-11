@@ -9,3 +9,5 @@ Automatically controlled curtains that can rise and fall：
 The Raspberry Pi 3, photosensor, motorized pulley system, PCB board and web graphics user interface form a complete curtain control system.
 
 The following is a brief overview of how this real-time project works in the form of a system block diagram.
+
+<img width="1197" alt="2018-04-11 11 18 20" src="https://user-images.githubusercontent.com/37375752/38611027-87858e5e-3d7a-11e8-9bc0-23d745524286.png">
