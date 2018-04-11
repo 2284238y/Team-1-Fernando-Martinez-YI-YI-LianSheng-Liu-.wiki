@@ -25,3 +25,5 @@ The specific control loop procedure is as follows:
             up = False
             down = True
         time.sleep(1200)
+
+The complete time control program can be found in the code.
