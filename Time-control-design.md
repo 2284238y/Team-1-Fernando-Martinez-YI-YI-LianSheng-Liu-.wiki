@@ -1,1 +1,1 @@
-Time control design
+About time control, we use the internal Raspberry Pi clock reset circuit.
