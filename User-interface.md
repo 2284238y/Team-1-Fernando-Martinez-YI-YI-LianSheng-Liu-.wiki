@@ -1,1 +1,22 @@
-About User interface, there are three buttons in this interface, they are up button, down button, and quit button.The quit button is set to red, and the up button and down button are set to black. Height and width are set to 10. The block diagram is below:
+About User interface, the block diagram is below:
+
+<img width="256" alt="2018-04-11 10 50 07" src="https://user-images.githubusercontent.com/37375752/38620014-633fcb7a-3d95-11e8-9cbb-cb7667d8d480.png">
+
+There are three buttons in this interface, they are up button, down button, and quit button.The quit button is set to red, and the up button and down button are set to black. Height and width are set to 10. The code of this part is as follow:
+
+quit_button = tk.Button(frame, 
+                   text="QUIT", 
+                   fg="red",
+                   command=quit)
+    quit_button.pack(side=tk.LEFT)
+    quit_button.config( height = 10, width = 10 )
+    up_button = tk.Button(frame,
+                   text="Up",
+                   command=go_up)
+    up_button.pack(side=tk.LEFT)
+    up_button.config( height = 10, width = 10 )
+    down_button = tk.Button(frame,
+                   text="Down",
+                   command=go_down)
+    down_button.pack(side=tk.LEFT)
+    down_button.config( height = 10, width = 10 )
