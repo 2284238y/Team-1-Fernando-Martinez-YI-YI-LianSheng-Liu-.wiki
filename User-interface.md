@@ -1,1 +1,1 @@
-User interface
+About User interface, there are three buttons in this interface, they are up button, down button, and quit button.The quit button is set to red, and the up button and down button are set to black. Height and width are set to 10. The block diagram is below:
