@@ -41,3 +41,9 @@ The loop code that controls the lifting of the curtain can be found in the main 
 The resulting graphical control interface is shown below:
 
 ![img_7313](https://user-images.githubusercontent.com/37375752/38620749-427fd518-3d97-11e8-9730-5126e8737b8e.JPG)
+
+There are two youtube videos that show the interface test:
+
+https://youtu.be/X50cB4sDrYg
+
+https://youtu.be/T8NYXYf3duc
