@@ -35,3 +35,7 @@ There are three buttons in this interface, they are up button, down button, and 
      down_button.pack(side=tk.LEFT)
 
      down_button.config( height = 10, width = 10 )
+
+The loop code that controls the lifting of the curtain can be found in the main loop of the code.
+
+The resulting graphical control interface is shown below:
