@@ -35,3 +35,5 @@ The some parts of the main loop code is below:
          down = True
          pwm.ChangeDutyCycle(2)
          print("Curtains should go down")
+
+The whole code of the main loop can be found in the code.
