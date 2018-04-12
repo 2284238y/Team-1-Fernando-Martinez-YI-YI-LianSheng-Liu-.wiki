@@ -59,3 +59,4 @@ The connected circuit is as follows:
 ![img_8942](https://user-images.githubusercontent.com/37375752/38678813-08b22e08-3e5a-11e8-99b7-24449d43c0fc.JPG)
 
 # Photo sensitive control
+the light sensor should be controlled by using the GPIO pin on the Raspberry Pi. The Raspberry Pi pins are as follows：
