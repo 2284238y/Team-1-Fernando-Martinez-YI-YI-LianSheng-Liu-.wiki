@@ -18,4 +18,16 @@ Item Weight | 0.32 ounces
 Product Dimensions | 4.7 x 2.8 x 0.2 inches
 Item Dimensions L x W x H | 4.72 x 2.76 x 0.2 inches
 
-### Elegoo uno R3
+#### Elegoo uno R3
+
+Brand Name | Elegoo
+-- | --
+EAN | 0746591610715 , 0753070352042
+Item Weight | 0.96  ounces
+Model Number | EL-CB-001
+Number of Items | 1
+Part Number | EL-CB-001
+UPC | 753070352042 , 746591610715
+
+# Motor Control
+In this real-time project, motor is driven by elego uno R3, the pinout of elegoo uno R3 is as follows:
