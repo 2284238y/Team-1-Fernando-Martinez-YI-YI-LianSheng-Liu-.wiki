@@ -46,8 +46,7 @@ Rotation/Support: | Bushing
 Pulse Width: | 500-2400 µs
 Connector Type: | JR
 
-
-
+![img_0576](https://user-images.githubusercontent.com/37375752/38679980-1211afe8-3e5d-11e8-8239-e6974fe29633.JPG)
 # Motor Control
 In this real-time project, motor is driven by elego uno R3, the pinout of elegoo uno R3 is as follows:
 ![u 2465706532 3650118957 fm 27 gp 0](https://user-images.githubusercontent.com/37375752/38678116-083a441c-3e58-11e8-99f3-2c7e464e913d.jpg)
@@ -58,3 +57,5 @@ The 5V pin and GND pin is used to drive the motor.In the picture below, the red 
 
 The connected circuit is as follows:
 ![img_8942](https://user-images.githubusercontent.com/37375752/38678813-08b22e08-3e5a-11e8-99b7-24449d43c0fc.JPG)
+
+# Photo sensitive control
