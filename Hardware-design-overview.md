@@ -35,4 +35,5 @@ UPC | 753070352042 , 746591610715
 In this real-time project, motor is driven by elego uno R3, the pinout of elegoo uno R3 is as follows:
 ![u 2465706532 3650118957 fm 27 gp 0](https://user-images.githubusercontent.com/37375752/38678116-083a441c-3e58-11e8-99f3-2c7e464e913d.jpg)
 
-The 5V pin and two GND pins are used to drive the motor.The connected circuit is as follows:
+The 5V pin and GND pin is used to drive the motor.The connected circuit is as follows:
+![img_8942](https://user-images.githubusercontent.com/37375752/38678813-08b22e08-3e5a-11e8-99b7-24449d43c0fc.JPG)
