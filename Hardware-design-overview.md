@@ -47,8 +47,10 @@ Pulse Width: | 500-2400 µs
 Connector Type: | JR
 
 ![img_0576](https://user-images.githubusercontent.com/37375752/38679980-1211afe8-3e5d-11e8-8239-e6974fe29633.JPG)
+
 # Motor Control
-In this real-time project, motor is driven by elego uno R3, the pinout of elegoo uno R3 is as follows:
+In this real-time project, Raspberry Pi pin 1 is used to control the motor, motor is driven by elego uno R3, the pinout of elegoo uno R3 is as follows:
+
 ![u 2465706532 3650118957 fm 27 gp 0](https://user-images.githubusercontent.com/37375752/38678116-083a441c-3e58-11e8-99f3-2c7e464e913d.jpg)
 
 The 5V pin and GND pin is used to drive the motor.In the picture below, the red and brown lines are connected:
@@ -60,3 +62,6 @@ The connected circuit is as follows:
 
 # Photo sensitive control
 the light sensor should be controlled by using the GPIO pin on the Raspberry Pi. The Raspberry Pi pins are as follows：
+<img width="308" alt="2018-04-12 14 37 27" src="https://user-images.githubusercontent.com/37375752/38680969-7b100d4e-3e5f-11e8-8319-fce38014c0d4.png">
+
+The pin connection is as shown in Figure ① ② ③ below:
