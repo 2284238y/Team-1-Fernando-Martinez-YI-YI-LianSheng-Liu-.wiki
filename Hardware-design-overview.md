@@ -32,6 +32,19 @@ Part Number | EL-CB-001
 UPC | 753070352042 , 746591610715
 
 #### Servo motor
+Tiny and lightweight with high output power. Servo can rotate approximately 180 degrees (90 in each direction), and works just like the standard kinds but smaller. these servos can be controled by using any servo code, hardware or library to control. And it also has a large output torque characteristics.
+
+Modulation: | Analog
+-- | --
+Torque: | 4.8V: 25.00 oz-in (1.80 kg-cm)
+Speed: | 4.8V: 0.12 sec/60°
+Weight: | 0.32 oz (9.0 g)
+Dimensions: | Length:0.91 in (23.0 mm); Width:0.48 in (12.2 mm); Height:1.14 in (29.0 mm)
+Motor Type: | 3-pole
+Gear Type: | Plastic
+Rotation/Support: | Bushing
+Pulse Width: | 500-2400 µs
+Connector Type: | JR
 
 
 
