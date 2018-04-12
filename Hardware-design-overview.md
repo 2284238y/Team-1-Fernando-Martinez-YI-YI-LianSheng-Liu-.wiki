@@ -68,3 +68,5 @@ The pin connection is as shown in Figure ① ② ③ below:
 ![img_4345](https://user-images.githubusercontent.com/37375752/38681843-9780fe50-3e61-11e8-996d-dda5fa94c138.JPG)
 
 The photo sensitive control circuit is shown below：
+
+<img width="381" alt="2018-04-12 14 58 50" src="https://user-images.githubusercontent.com/37375752/38682050-10ca3e52-3e62-11e8-8449-4a36561d4d97.png">
