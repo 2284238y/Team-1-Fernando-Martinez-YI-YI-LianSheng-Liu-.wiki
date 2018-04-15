@@ -64,6 +64,7 @@ When the motor starts to work, the motor rotates clockwise and the curtains down
 
 # Photo sensitive control
 the light sensor should be controlled by using the GPIO pin on the Raspberry Pi. The Raspberry Pi pins are as follows：
+
 <img width="308" alt="2018-04-12 14 37 27" src="https://user-images.githubusercontent.com/37375752/38680969-7b100d4e-3e5f-11e8-8319-fce38014c0d4.png">
 
 The pin connection is as shown in Figure ① ② ③ below:
