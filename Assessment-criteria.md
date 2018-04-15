@@ -70,13 +70,15 @@ The Raspberry Pi automatically detects the UI button. If it is detected that the
  
   Links of the Twitter and YouTube are below:
 
-  YouTube: [Photo sensitive control test 1](https://www.youtube.com/watch?v=SZ_Wty5v22Y&feature=youtu.be)
+  YouTube: 
 
-           [Photo sensitive control test 2](https://www.youtube.com/watch?v=Fl68NOJqWSA&feature=youtu.be)
+  [Photo sensitive control test 1](https://www.youtube.com/watch?v=SZ_Wty5v22Y&feature=youtu.be)
 
-           [Interface test 1](https://www.youtube.com/watch?v=X50cB4sDrYg&feature=youtu.be)
+  [Photo sensitive control test 2](https://www.youtube.com/watch?v=Fl68NOJqWSA&feature=youtu.be)
 
-           [Interface test 2](https://www.youtube.com/watch?v=T8NYXYf3duc&feature=youtu.be)
+  [Interface test 1](https://www.youtube.com/watch?v=X50cB4sDrYg&feature=youtu.be)
+
+  [Interface test 2](https://www.youtube.com/watch?v=T8NYXYf3duc&feature=youtu.be)
 
   Twitter: @InteBliSym [Intelligent Blind System](https://twitter.com/InteBliSym)
 
