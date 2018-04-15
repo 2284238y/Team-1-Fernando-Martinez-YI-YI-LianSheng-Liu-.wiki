@@ -41,7 +41,7 @@ The photo sensitive control system block diagram is below:
     
 The whole code of this module can be found in the code.
 
-For information on how this section works, refer to the System Flow Chart in the Readme.
+For information on how this section works, refer to the System Flow Chart in the [README](https://github.com/2284238y/Team-1-Fernando-Martinez-YI-YI-LianSheng-Liu-/blob/master/README.md).
 
 There are two youtube links about my photo sensitive control test:
 https://youtu.be/SZ_Wty5v22Y
