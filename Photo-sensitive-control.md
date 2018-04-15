@@ -19,7 +19,7 @@ The photo sensitive control system block diagram is below:
         else:
             stable-=1
 
-(3). Next, if stable > 10, curtains rise; if the stable < -10, curtain down; Observe the value of count at the same time, if count>30, stop working.
+(3). Next, if stable > 10,the program enters the increment buffer and check the buffer, if the buffer is greater than 30,curtains rise; if the stable < -10, the program enters the decrement buffer and check the buffer, if the buffer is less than 30,curtain down.
 
 
         if(stable>10 and not up):
@@ -40,6 +40,8 @@ The photo sensitive control system block diagram is below:
                 count = 0
     
 The whole code of this module can be found in the code.
+
+For information on how this section works, refer to the System Flow Chart in the Readme.
 
 There are two youtube links about my photo sensitive control test:
 https://youtu.be/SZ_Wty5v22Y
