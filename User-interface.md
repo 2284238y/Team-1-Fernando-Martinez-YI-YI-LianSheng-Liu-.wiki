@@ -42,6 +42,8 @@ The resulting graphical control interface is shown below:
 
 ![img_7313](https://user-images.githubusercontent.com/37375752/38620749-427fd518-3d97-11e8-9730-5126e8737b8e.JPG)
 
+For information on how this section works, refer to the System Flow Chart in the [README](https://github.com/2284238y/Team-1-Fernando-Martinez-YI-YI-LianSheng-Liu-/blob/master/README.md).
+
 There are two youtube videos that show the interface test:
 
 https://youtu.be/X50cB4sDrYg
