@@ -23,3 +23,27 @@
 * Answer: User space, since it is easier to implement (it is higher level than kernel), and the introduced latency by using the user space is acceptable given the application.
 
 - [x] 7.Data flow from hardware to GUI to output with data formats, latencies, processing and conversions.  
+![flow chart](https://user-images.githubusercontent.com/37375752/38773667-6776914e-404a-11e8-9d80-2cdd4ab1935c.png)
+
+- [x] 8.Buffering of data: how many samples?  
+
+* Answer: Buffer need to be used! In this project, we use buffer in photo sensor control. Through the detection of Increment buffer and decrement buffer, to achieve control of rising and falling curtains.
+
+- [x] 9.How does the buffering impact on the real-time performance and how much latency is introduced?  
+
+* Answer: The buffer buffers the data to solve the slow and fast handover problem. The fast buffer needs to transfer the data little by little to slow areas. For buffers, the larger the space, the smaller the performance impact. There is a 30 second latency introduced
+
+- [x] 10.Post processing of data and how that introduces latencies / processor load? 
+
+* Answer: If unreliable sensor readings, increase sampling rate and create buffer of several samples which can be passed to post-processing and filtered e.g. median filter to smooth out values and provide more reliable result.
+
+- [x] 11.How many threads are needed and/or how can the load be distributed to allow a responsive application?  
+
+* Answer: There are four threads.
+
+- [x] 12.How to implement the GUI? Permitted refresh rate and latency resulted from it.  
+
+* Answer: The GUI of choice is a phone app. But the code for the current version is available here, and you can see what it looks like in our YouTube video.
+The Raspberry Pi automatically detects the UI button. If it is detected that the UP button has been clicked, the curtain will rise; if the down button is clicked, the curtain will drop. Permitted refresh rate and latency resulted is 30 seconds.
+
+- [x] 13.Structure of the software in classes, associated unit tests to turn it into reliable software  
