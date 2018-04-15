@@ -67,10 +67,16 @@ Fernando Martinez: Only gives the title of the project and write LICENSE
 - [x] 17.What is the release strategy / publication / publicity? How is that measured and deemed to be successful?  
 * Answer: Own Twitter and YouTube pages are used in our team. They are used strategy, publication and publicity.
  
-Links of the Twitter and YouTube are below:
+  Links of the Twitter and YouTube are below:
 
-Some YouTube video can show the result of the project, in these YouTube videos, the motor rotates clockwise, the curtain down; the motor rotates counterclockwise and the curtains rise. It can be measured and deemed to be successful.
+  YouTube: [Photo sensitive control test 1](https://www.youtube.com/watch?v=SZ_Wty5v22Y&feature=youtu.be)
+           [Photo sensitive control test 2](https://www.youtube.com/watch?v=Fl68NOJqWSA&feature=youtu.be)
+           [Interface test 1](https://www.youtube.com/watch?v=X50cB4sDrYg&feature=youtu.be)
+           [Interface test 2](https://www.youtube.com/watch?v=T8NYXYf3duc&feature=youtu.be)
+  Twitter: @InteBliSym [Intelligent Blind System](https://twitter.com/InteBliSym)
+
+  Some YouTube video can show the result of the project, in these YouTube videos, the motor rotates clockwise, the curtain down; the motor rotates counterclockwise and the curtains rise. It can be measured and deemed to be successful.
 
 - [x] 18.Measurement of success of the application in the context of the problem given and evaluation of it.
 
-Answer: 
+* Answer: 
