@@ -27,3 +27,5 @@ The specific control loop procedure is as follows:
         time.sleep(1200)
 
 The complete time control program can be found in the code.
+
+For information on how this section works, refer to the System Flow Chart in the [README](https://github.com/2284238y/Team-1-Fernando-Martinez-YI-YI-LianSheng-Liu-/blob/master/README.md).
