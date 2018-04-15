@@ -86,4 +86,4 @@ The Raspberry Pi automatically detects the UI button. If it is detected that the
 
 - [x] 18.Measurement of success of the application in the context of the problem given and evaluation of it.
 
-* Answer: 
+* Answer: IT IS SUCCESSFUL! Watch these YouTube videos  
