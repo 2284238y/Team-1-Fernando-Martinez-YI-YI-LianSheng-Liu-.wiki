@@ -68,6 +68,7 @@ the light sensor should be controlled by using the GPIO pin on the Raspberry Pi.
 <img width="308" alt="2018-04-12 14 37 27" src="https://user-images.githubusercontent.com/37375752/38680969-7b100d4e-3e5f-11e8-8319-fce38014c0d4.png">
 
 The pin connection is as shown in Figure ① ② ③ below:
+
 ![img_4345](https://user-images.githubusercontent.com/37375752/38681843-9780fe50-3e61-11e8-996d-dda5fa94c138.JPG)
 
 The photo sensitive control circuit is shown below：
