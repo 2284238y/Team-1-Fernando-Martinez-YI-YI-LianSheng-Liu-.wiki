@@ -60,6 +60,8 @@ The 5V pin and GND pin is used to drive the motor.In the picture below, the red 
 The connected circuit is as follows:
 ![img_8942](https://user-images.githubusercontent.com/37375752/38678813-08b22e08-3e5a-11e8-99b7-24449d43c0fc.JPG)
 
+When the motor starts to work, the motor rotates clockwise and the curtains down; the motor rotates counterclockwise and the curtains rise.
+
 # Photo sensitive control
 the light sensor should be controlled by using the GPIO pin on the Raspberry Pi. The Raspberry Pi pins are as follows：
 <img width="308" alt="2018-04-12 14 37 27" src="https://user-images.githubusercontent.com/37375752/38680969-7b100d4e-3e5f-11e8-8319-fce38014c0d4.png">
