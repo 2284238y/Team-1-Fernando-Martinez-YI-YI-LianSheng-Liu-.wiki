@@ -16,3 +16,4 @@ In order to realize the diversified control of automatic curtains, in this proje
 
 - [Software design overview](https://github.com/2284238y/Team-1-Fernando-Martinez-YI-YI-LianSheng-Liu-/wiki/Software-design-overview)
 
+- [Assessment criteria](https://github.com/2284238y/Team-1-Fernando-Martinez-YI-YI-LianSheng-Liu-/wiki/Assessment-criteria)
