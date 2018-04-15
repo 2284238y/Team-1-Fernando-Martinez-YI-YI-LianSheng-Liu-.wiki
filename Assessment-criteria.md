@@ -47,3 +47,30 @@
 The Raspberry Pi automatically detects the UI button. If it is detected that the UP button has been clicked, the curtain will rise; if the down button is clicked, the curtain will drop. Permitted refresh rate and latency resulted is 30 seconds.
 
 - [x] 13.Structure of the software in classes, associated unit tests to turn it into reliable software  
+![structure of the software in classes](https://user-images.githubusercontent.com/37375752/38782152-b492d2ca-40e6-11e8-8b9e-05999da98027.png)
+
+- [x] 14.Team structure: which roles in a team of 3 and how equal contributions are guaranteed?  
+
+* Answer: 
+Yi Yi: Hardware design, software design, write the code of the project, write all GitHub related contents, and finish Wiki, record and upload YouTube videos, make social media engagement, finished the PPT and presentation.
+
+Fernando Martinez: Only gives the title of the project and write LICENSE
+
+- [x] 15.How much time is allocated to hard, software and debugging and how is this interleaved?  
+
+* Answer: The time for hardware design coincided with final year project deadlines. Hence, it took 4 weeks to sort out the hardware. 4 more weeks are allocated to software development, and then 1 weeks for debugging. The time allocation has worked out successfully.
+
+- [x] 16.Which version control software is used? How are releases / milestones done and numbered?  
+
+* Answer: GitHub was used as the version control software, used via command line.
+
+- [x] 17.What is the release strategy / publication / publicity? How is that measured and deemed to be successful?  
+* Answer: Own Twitter and YouTube pages are used in our team. They are used strategy, publication and publicity.
+ 
+Links of the Twitter and YouTube are below:
+
+Some YouTube video can show the result of the project, in these YouTube videos, the motor rotates clockwise, the curtain down; the motor rotates counterclockwise and the curtains rise. It can be measured and deemed to be successful.
+
+- [x] 18.Measurement of success of the application in the context of the problem given and evaluation of it.
+
+Answer: 
