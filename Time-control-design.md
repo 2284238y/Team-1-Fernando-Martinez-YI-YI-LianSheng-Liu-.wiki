@@ -28,6 +28,6 @@ The specific control loop procedure is as follows:
 
 The complete time control program can be found in the code.
 
-The Raspberry Pi automatically detects the time. If the time reaches five o'clock in the morning, the curtains rise; if the time is up to seven o'clock in the evening, the curtains drop.
+Working principle: The Raspberry Pi automatically detects the time. If the time reaches five o'clock in the morning, the curtains rise; if the time is up to seven o'clock in the evening, the curtains drop.
 
 For information on how this section works, refer to the System Flow Chart in the [README](https://github.com/2284238y/Team-1-Fernando-Martinez-YI-YI-LianSheng-Liu-/blob/master/README.md).
