@@ -52,9 +52,10 @@ The Raspberry Pi automatically detects the UI button. If it is detected that the
 - [x] 14.Team structure: which roles in a team of 3 and how equal contributions are guaranteed?  
 
 * Answer: 
-Yi Yi: Hardware design, software design, write the code of the project, write all GitHub related contents, and finish Wiki, record and upload YouTube videos, make social media engagement, finished the PPT and presentation.
 
-Fernando Martinez: Only gives the title of the project and write LICENSE
+  Yi Yi: Hardware design, software design, write the code of the project, write all GitHub related contents, and finish Wiki, record and upload YouTube videos, make social media engagement, finished the PPT and presentation.
+
+  Fernando Martinez: Only gives the title of the project and write LICENSE
 
 - [x] 15.How much time is allocated to hard, software and debugging and how is this interleaved?  
 
@@ -70,9 +71,13 @@ Fernando Martinez: Only gives the title of the project and write LICENSE
   Links of the Twitter and YouTube are below:
 
   YouTube: [Photo sensitive control test 1](https://www.youtube.com/watch?v=SZ_Wty5v22Y&feature=youtu.be)
+
            [Photo sensitive control test 2](https://www.youtube.com/watch?v=Fl68NOJqWSA&feature=youtu.be)
+
            [Interface test 1](https://www.youtube.com/watch?v=X50cB4sDrYg&feature=youtu.be)
+
            [Interface test 2](https://www.youtube.com/watch?v=T8NYXYf3duc&feature=youtu.be)
+
   Twitter: @InteBliSym [Intelligent Blind System](https://twitter.com/InteBliSym)
 
   Some YouTube video can show the result of the project, in these YouTube videos, the motor rotates clockwise, the curtain down; the motor rotates counterclockwise and the curtains rise. It can be measured and deemed to be successful.
